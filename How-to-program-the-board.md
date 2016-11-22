@@ -1,6 +1,6 @@
 # Launch Vivado :100: 
 
-* `ssh cimepe26` (do next operations on this machine)
+* `ssh cimepe28` (do next operations on this machine)
 * `cd Neurons/nn-zybo-for-students/`
 * `source ${HOME}/settings/settings_vivado_2015_2.sh`
 * `make vivado` to launch vivado
@@ -23,6 +23,9 @@
 * `picocom -b 115200 /dev/ttyUSBx` to open local serial console
 * build `myapp` and `myfsbl` (click on :hammer: icon)
 * connect the Zybo board to **QSPI** with the jumper
+* `cd ~/Neurons/nn-zybo-for-students/vivadoprj/project_2/project_2.sdk/myapp/Release`
+* `make clean` and `make` to generate `myapp.elf`
+* `cd ~/Neurons/nn-zybo-for-students`
 * `make` to flash the FPGA with everything
 * click on the board button **PS-SRST** to restart the board
 
