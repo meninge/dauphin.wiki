@@ -22,4 +22,6 @@
 
 * `picocom -b 115200 /dev/ttyUSBx` to open local serial console
 * build `myapp` and `myfsbl` (click on :hammer: icon)
-* program FPGA (clock on flow chart icon)
+* connect the Zybo board to **QSPI** with the jumper
+* `make clean` and `make` to flash the FPGA with everything
+* click on the board button **PS-SRST** to restart the board
