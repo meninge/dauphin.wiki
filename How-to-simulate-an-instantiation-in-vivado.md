@@ -1,7 +1,7 @@
 # Créer un fichier test_nom.vhd
 
 Utiliser le template fait avec le prof dans test_bench/test_dsp.vhd
-
+```VHDL
 LIBRARY ieee;
 USE ieee.std_logic_1164.ALL;
 USE ieee.std_logic_unsigned.all;
