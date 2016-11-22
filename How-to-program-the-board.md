@@ -1,5 +1,6 @@
 # Launch Vivado :100: 
 
+* `ssh cimepe26` (do next operations on this machine)
 * `cd Neurons/nn-zybo-for-students/`
 * `source ${HOME}/settings/settings_vivado_2015_2.sh`
 * `make vivado` to launch vivado
@@ -15,4 +16,10 @@
 * click on "File" -> "Export" -> "Export Hardware"
 * check the box "Include bitstream"
 * click on "File" -> "Launch SDK" to launch the SDK :shipit: and click "OK"
-* `hw_server -s tcp::3121` in a new terminal to launch the hardware server
+* `hw_server -s tcp::3121` in a new local terminal to launch the hardware server
+
+# Program the FPGA and launch `main`
+
+* `picocom -b 115200 /dev/ttyUSBx` to open local serial console
+* build `myapp` and `myfsbl` (click on :hammer: icon)
+* program FPGA (clock on flow chart icon)
