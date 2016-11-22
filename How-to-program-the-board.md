@@ -23,5 +23,17 @@
 * `picocom -b 115200 /dev/ttyUSBx` to open local serial console
 * build `myapp` and `myfsbl` (click on :hammer: icon)
 * connect the Zybo board to **QSPI** with the jumper
-* `make clean` and `make` to flash the FPGA with everything
+* `make` to flash the FPGA with everything
 * click on the board button **PS-SRST** to restart the board
+
+# If `-lrsa` or `-lxil` error at build
+
+## For `-lrsa`
+* `cd ~/Neurons/nn-zybo-for-students/vivadoprj/project_2/project_2.sdk/myfsbl_bsp/ps7_cortexa9_0/libsrc/xilrsa_v1_1/src`
+* `cp ~/lib_faults/librsa.a .`
+
+## For `-lxil`
+* `cd ~/Neurons/nn-zybo-for-students/vivadoprj/project_2/project_2.sdk/myapp_bsp`
+* `make`
+* `cd ~/Neurons/nn-zybo-for-students/vivadoprj/project_2/project_2.sdk/myfsbl_bsp`
+* `make`
