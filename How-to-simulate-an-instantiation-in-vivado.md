@@ -32,6 +32,7 @@ BEGIN
    PORT MAP (
        clk       => clk,
        rst       => rst
+...
    );       
 
    -- Clock process definitions( clock with 50% duty cycle is generated here.
@@ -53,6 +54,7 @@ BEGIN
       b         <= B"00" & X"0000";
       load      <= '1';
       load_data <= X"0000_0000_0000";
+...
    end process;
 END;
 ```
