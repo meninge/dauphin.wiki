@@ -1,6 +1,6 @@
 # Launch Vivado :100: 
 
-* `ssh cimepe28` (do next operations on this machine)
+* `ssh -X cimepe28` (do next operations on this machine)
 * `cd Neurons/nn-zybo-for-students/`
 * `source ${HOME}/settings/settings_vivado_2015_2.sh`
 * `make vivado` to launch vivado
