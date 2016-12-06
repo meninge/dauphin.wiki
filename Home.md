@@ -2,7 +2,7 @@ Welcome to the dauphin wiki!
 
 ## What is the project about ?
 
-This project is part of the Embedded Systems and Software education at Grenoble Institute of Technology, and in cooperation with TIMA laboratory.
+This project is part of the Embedded Systems and Software education at [Grenoble Institute of Technology](http://www.grenoble-inp.fr/welcome/), and in cooperation with TIMA laboratory.
 
 The goal is to design and implement a neural network on a FPGA board. The test application of our project will be [MNIST](http://yann.lecun.com/exdb/mnist/) digits recognition.
 
