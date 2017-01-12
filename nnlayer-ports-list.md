@@ -8,7 +8,7 @@ is mapped.
 |---|---|---|---|---|---|
 |               | fifo_out_data | data_in        |              |                 |  data_in        |
 | fifo_out_data |               | write_data     |              |                 |  write data     |  
-|               | fifo_out_ack  | data_in_ready  |              | ctrl_we_valid   | ctrl_we_valid (via distribuf)  |
+|               | fifo_out_ack  | data_in_ready  |              | ctrl_accu_add   | ctrl_accu_add (via distribuf)  |
 | fifo_out_ack  |               | write_ready    |              | ctrl_we_valid   | ctrl_we_valid (via distribuf)  |
 |               | fifo_out_rdy  | data_in_valid  |              | sensor_we_valid |                 |
 | fifo_out_rdy  |               | write_enable   |              | sensor_we_valid |                 |
